@@ -1,0 +1,16 @@
+wwwroot\images\AussiePizza.jpg
+wwwroot\images\capricciosa.jpg
+wwwroot\images\CheeseNCornPizza.jpg
+wwwroot\images\ChickenPizza.jpg
+wwwroot\images\farmhouse.jpg
+wwwroot\images\hawaiian.jpg
+wwwroot\images\KaleAndSausagePizza.jpg
+wwwroot\images\MacnCheesePizza.jpg
+wwwroot\images\MexicanGreenWavePizza.jpg
+wwwroot\images\PaneerMakhniPizza.jpg
+wwwroot\images\PaneerPizza.jpg
+wwwroot\images\PepperoniPizza.jpg
+wwwroot\images\pizza-ico.png
+wwwroot\images\pizzamargherita.jpg
+wwwroot\images\SpringPizza.jpg
+wwwroot\images\veggiedeluxepizza.jpg
